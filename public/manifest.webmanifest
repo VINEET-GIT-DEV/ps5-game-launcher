@@ -1,0 +1,17 @@
+{
+  "name": "PS5 Game Launcher — 332 Browser Games",
+  "short_name": "PS5 Launcher",
+  "description": "PS5-style browser game launcher with 332 instant-play ported browser games.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04060e",
+  "theme_color": "#04060e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
